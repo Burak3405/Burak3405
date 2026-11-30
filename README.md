@@ -1,4 +1,3 @@
-<!-- ============================== HEADER ============================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:5c0f0f,100:e53935&height=220&section=header&text=Hi%2C%20I'm%20Burak&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineering%20Student&descSize=18&descAlignY=56" width="100%" alt="header"/>
 </p>
@@ -14,7 +13,6 @@
   <img src="https://img.shields.io/github/followers/Burak3405?label=followers&style=flat-square&color=e0c48c&labelColor=161b22" alt="followers"/>
 </p>
 
-<!-- ============================== ABOUT ============================== -->
 <p align="center">
   <img src="assets/hero.svg" width="100%" alt="about me terminal + animated avatar"/>
 </p>
@@ -30,7 +28,6 @@
 </tr>
 </table>
 
-<!-- ============================== TECH ============================== -->
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
@@ -39,7 +36,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,windows&theme=dark" alt="tools"/>
 </p>
 
-<!-- ============================== PROJECTS ============================== -->
 <h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
@@ -95,7 +91,6 @@ Command-line utility that encrypts and decrypts text data.<br/>
 
 <p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
 
-<!-- ============================== STATS ============================== -->
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
@@ -106,7 +101,6 @@ Command-line utility that encrypts and decrypts text data.<br/>
   <img src="https://streak-stats.demolab.com?user=Burak3405&hide_border=true&background=0D1117&ring=E0C48C&fire=E53935&currStreakLabel=E0C48C&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="streak"/>
 </p>
 
-<!-- ============================== SNAKE ============================== -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Burak3405/Burak3405/output/github-snake-dark.svg"/>
@@ -115,14 +109,10 @@ Command-line utility that encrypts and decrypts text data.<br/>
   </picture>
 </p>
 
-<!-- ============================== CONTACT ============================== -->
 <h2 align="center">📫 Let's Connect</h2>
 
 <p align="center">
   <a href="https://github.com/Burak3405"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <!-- TODO: e-postanı / LinkedIn'ini ekle, sonra bu yorumları kaldır -->
-  <!-- <a href="mailto:EMAIL_ADRESIN"><img src="https://img.shields.io/badge/Email-E0C48C?style=for-the-badge&logo=gmail&logoColor=161b22"/></a> -->
-  <!-- <a href="https://linkedin.com/in/KULLANICI_ADIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> -->
 </p>
 
 <p align="center">
