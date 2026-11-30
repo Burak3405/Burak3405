@@ -42,36 +42,37 @@
 <!-- ============================== PROJECTS ============================== -->
 <h2 align="center">🚀 Featured Projects</h2>
 
+<!-- PROJECTS:START -->
 <table align="center">
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [Kira Takibi](https://github.com/Burak3405/Kira_app)
-Web app for landlords to track properties, tenants, contracts and monthly rent payments. Mobile-friendly, with a [live demo](https://burak1h.pythonanywhere.com/login).<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+### 🐱 [Q](https://github.com/Burak3405/Q)
+A tiny desktop cat that studies at a kotatsu in the corner of your screen and reacts to your music, games and breaks. Everything is drawn in code: ~1 MB exe, ~6 MB RAM.<br/>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"/>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎡 [Pera](https://github.com/Burak3405/Pera)
 Drag-and-wheel file converter & editor for Windows: 27 tools, 46 input formats — images, video, audio, PDF, Office and more.<br/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"/> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌦️ [Weather App](https://github.com/Burak3405/Python_weather_app)
-Desktop weather application with a clean PyQt6 interface.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+### 🏠 [Kira Takibi](https://github.com/Burak3405/Kira_app)
+Web app for landlords to track properties, tenants, contracts and monthly rent payments. Mobile-friendly, with a [live demo](https://burak1h.pythonanywhere.com/login).<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 [Stock Tracker Bot](https://github.com/Burak3405/Python_stock_tracker_bot)
-Scrapes e-commerce sites and fires real-time Windows notifications when a product is back in stock.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/BeautifulSoup-8B949E?style=flat-square"/>
+### 🌦️ [Weather App](https://github.com/Burak3405/Python_weather_app)
+Desktop weather application with a clean PyQt6 interface.<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt6"/>
 
 </td>
 </tr>
@@ -80,20 +81,21 @@ Scrapes e-commerce sites and fires real-time Windows notifications when a produc
 
 ### 🧮 [Matrix Calculator](https://github.com/Burak3405/Python_matrix_calculator)
 CLI tool for dynamic matrix creation and linear-algebra computations.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Linear%20Algebra-B71C1C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Linear%20Algebra-B71C1C?style=flat-square" alt="Linear Algebra"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 [Encryption Program](https://github.com/Burak3405/Python_encryption_program)
-Command-line utility that encrypts and decrypts text data.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/CLI-161b22?style=flat-square&logo=gnometerminal&logoColor=white"/>
+### 🎯 [Wheel Spinner](https://github.com/Burak3405/Python_wheel_spinner)
+Desktop wheel spinner with a Tkinter GUI.<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Tkinter-8B949E?style=flat-square" alt="Tkinter"/>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
+<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Python_encryption_program">encryption program</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_stock_tracker_bot">stock tracker bot</a> · <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a></sub></p>
+<!-- PROJECTS:END -->
 
 <!-- ============================== STATS ============================== -->
 <h2 align="center">📊 GitHub Stats</h2>
