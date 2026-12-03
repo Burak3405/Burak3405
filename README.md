@@ -49,6 +49,22 @@ A tiny desktop cat that studies at a kotatsu in the corner of your screen and re
 </td>
 <td width="50%" valign="top">
 
+### [Pera](https://github.com/Burak3405/Pera)
+Drag-and-wheel file converter & editor for Windows: 27 tools, 46 input formats — images, video, audio, PDF, Office and more.<br/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Sonsuz Yol](https://github.com/Burak3405/sonsuz-yol)
+Atmospheric, endless driving in the browser: 9 cars and 6 routes modeled in code, with synthesized music and sound. No score, no timer, no worries: just the road. [Play it](https://burak3405.github.io/sonsuz-yol/).<br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
 ### [Kira Takibi](https://github.com/Burak3405/Kira_app)
 Web app for landlords to track properties, tenants, contracts and monthly rent payments. Mobile-friendly, with a [live demo](https://burak1h.pythonanywhere.com/login).<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -58,25 +74,9 @@ Web app for landlords to track properties, tenants, contracts and monthly rent p
 <tr>
 <td width="50%" valign="top">
 
-### [Pera](https://github.com/Burak3405/Pera)
-Drag-and-wheel file converter & editor for Windows: 27 tools, 46 input formats — images, video, audio, PDF, Office and more.<br/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
 ### [Weather App](https://github.com/Burak3405/Python_weather_app)
 Desktop weather application with a clean PyQt6 interface.<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Stock Tracker Bot](https://github.com/Burak3405/Python_stock_tracker_bot)
-Scrapes e-commerce sites and fires real-time Windows notifications when a product is back in stock.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/BeautifulSoup-8B949E?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
@@ -89,7 +89,7 @@ CLI tool for dynamic matrix creation and linear-algebra computations.<br/>
 </tr>
 </table>
 
-<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Python_encryption_program">encryption program</a> · <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
+<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Python_stock_tracker_bot">stock tracker bot</a> · <a href="https://github.com/Burak3405/Python_encryption_program">encryption program</a> · <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
