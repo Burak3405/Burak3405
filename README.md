@@ -81,15 +81,15 @@ Desktop weather application with a clean PyQt6 interface.<br/>
 </td>
 <td width="50%" valign="top">
 
-### [Matrix Calculator](https://github.com/Burak3405/Python_matrix_calculator)
-CLI tool for dynamic matrix creation and linear-algebra computations.<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Linear%20Algebra-B71C1C?style=flat-square"/>
+### [Çayır Ekosistemi](https://github.com/Burak3405/cayir-ekosistemi-sim)
+An ecosystem simulation in the browser where rabbits, foxes and hawks keep each other in balance across the seasons, with a [live demo](https://burak3405.github.io/cayir-ekosistemi-sim/ekosistem.html).<br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Canvas-B71C1C?style=flat-square"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Python_stock_tracker_bot">stock tracker bot</a> · <a href="https://github.com/Burak3405/Python_encryption_program">encryption program</a> · <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
+<p align="center"><sub>…and more: <a href="https://github.com/Burak3405/Python_matrix_calculator">matrix calculator</a> · <a href="https://github.com/Burak3405/Python_stock_tracker_bot">stock tracker bot</a> · <a href="https://github.com/Burak3405/Python_encryption_program">encryption program</a> · <a href="https://github.com/Burak3405/Cpp_basic_password_generator">password generator</a> · <a href="https://github.com/Burak3405/Python_slot_game">slot game</a> · <a href="https://github.com/Burak3405/Python_wheel_spinner">wheel spinner</a></sub></p>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
